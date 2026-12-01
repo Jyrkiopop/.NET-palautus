@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OmaRaylibPeli")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+714d74d62552e332d39e9f47db9efff765ae5941")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+69794dd6c39ac39ea8618ba4a34701a898f68447")]
 [assembly: System.Reflection.AssemblyProductAttribute("OmaRaylibPeli")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OmaRaylibPeli")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "ILxWbbBZosk=",
+  "success": true,
+  "projectFilePath": "C:\\Tiedostot\\.NET-palautus\\OmaRaylibPeli\\OmaRaylibPeli.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\s2401273\\.nuget\\packages\\raylib-cs\\8.1.0\\raylib-cs.8.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}
